@@ -1,3 +1,41 @@
+<!-- dotart-readme -->
+<div align="center">
+
+```
+⠀⣤⣾⣿⣿⣿⣷⣦⠀⠀⠀⢿⣿⣆⠀⠀⠀⠀⣼⣿⡏⠀⢰⣿⣿⣷⠀⠀⠀⣿⣿⡆⠀⠀⣿⣿⣿⣿⣿⣶⣦⡀⠀⠀⠀⠀⠀⢰⣿⣿⣿⡀⠀⠀⠀⠀⠀⣤⣾⣿⣿⣿⣷⣦⠀⠀⠀⢸⣿⣿⠀⠀⠀⢸⣿⣿
+⢸⣿⡟⠁⠀⠈⢻⣿⡧⠀⠀⠈⣿⣿⡄⠀⠀⣼⣿⡟⠀⠀⢸⣿⣿⣿⣇⠀⠀⣿⣿⡇⠀⠀⣿⣿⡏⠉⠉⠙⣿⣿⡆⠀⠀⠀⠀⣾⣿⢻⣿⣇⠀⠀⠀⠀⢸⣿⡟⠁⠀⠈⢻⣿⡧⠀⠀⢸⣿⣿⠀⠀⠀⢸⣿⣿
+⠸⣿⣷⣄⣀⡀⠀⠀⠀⠀⠀⠀⠘⣿⣿⡄⣸⣿⡟⠀⠀⠀⢸⣿⣷⢹⣿⡄⠀⣿⣿⡇⠀⠀⣿⣿⡇⠀⠀⠀⣿⣿⡇⠀⠀⠀⢰⣿⡿⠀⣿⣿⡀⠀⠀⠀⠸⣿⣷⣄⣀⡀⠀⠀⠀⠀⠀⢸⣿⣿⣀⣀⣀⣸⣿⣿
+⠀⠙⠻⠿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠘⣿⣷⣿⡟⠀⠀⠀⠀⢸⣿⣿⠀⢿⣷⠀⣿⣿⡇⠀⠀⣿⣿⡇⠀⠀⠀⣿⣿⡇⠀⠀⠀⣾⣿⠇⠀⢹⣿⣇⠀⠀⠀⠀⠙⠻⠿⣿⣿⣿⣦⡀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿
+⠀⠀⠀⠀⠀⠈⠹⣿⣿⠀⠀⠀⠀⠀⢸⣿⣿⠁⠀⠀⠀⠀⢸⣿⣿⠀⠘⣿⣇⢿⣿⡇⠀⠀⣿⣿⡇⠀⠀⠀⣿⣿⡇⠀⠀⢰⣿⣿⣶⣶⣾⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠈⠹⣿⣿⠀⠀⢸⣿⣿⠀⠀⠀⢸⣿⣿
+⢿⣿⣧⡀⠀⢀⣰⣿⣿⠀⠀⠀⠀⠀⢸⣿⣿⠀⠀⠀⠀⠀⢸⣿⣿⠀⠀⢹⣿⣿⣿⡇⠀⠀⣿⣿⣇⣀⣀⣠⣿⣿⠇⠀⠀⣾⣿⡏⠉⠉⠉⢻⣿⣇⠀⠀⢿⣿⣧⡀⠀⢀⣰⣿⣿⠀⠀⢸⣿⣿⠀⠀⠀⢸⣿⣿
+⠈⠻⢿⣿⣿⣿⡿⠟⠁⠀⠀⠀⠀⠀⢸⣿⣿⠀⠀⠀⠀⠀⠸⣿⣿⠀⠀⠀⢿⣿⣿⠇⠀⠀⣿⣿⣿⣿⣿⠿⠟⠁⠀⠀⢰⣿⣿⠀⠀⠀⠀⠘⣿⣿⡀⠀⠈⠻⢿⣿⣿⣿⡿⠟⠁⠀⠀⢸⣿⣿⠀⠀⠀⢸⣿⣿
+```
+
+**This repository contains a prototype for the Odor Monitoring Dashboard, which visualizes odor concentration data based on the FIDOL method (Frequency, Intensity, Duration, Offensiveness, Location).**
+
+`HTML / CSS / JS`
+
+```
+● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ● ○ ○ ●
+```
+
+</div>
+
+## ● At a glance
+
+| | |
+|---|---|
+| **Repo** | [kizo-88/syndash-prototype](https://github.com/kizo-88/syndash-prototype) |
+| **Stack** | HTML / CSS / JS |
+
+## ● Quick start
+
+```bash
+# static site: open index.html in a browser
+```
+
+---
+
 
 ---
 
